@@ -1,0 +1,1 @@
+src/components/Rating/index.js
